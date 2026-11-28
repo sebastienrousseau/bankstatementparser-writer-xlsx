@@ -20,6 +20,9 @@ project adheres to [Semantic Versioning](https://semver.org/).
   reran a medium-severity-only scan whenever the full scan failed, and
   CI ran only the medium-severity scan, so a low-severity finding could
   pass both. The full scan is clean.
+- CI: the Security workflow audits every locked requirements set
+  (runtime, dev, docs, fuzz, build and sbom), not only some of them,
+  so an advisory in the release tooling fails CI too.
 
 ### Fixed
 
