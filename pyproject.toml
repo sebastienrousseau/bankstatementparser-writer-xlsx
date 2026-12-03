@@ -2,7 +2,7 @@
 name = "bankstatementparser-writer-xlsx"
 version = "0.0.37"
 description = "Excel (.xlsx) writer for bankstatementparser-parsed bank statements."
-authors = ["Sebastien Rousseau <sebastian.rousseau@gmail.com>"]
+authors = ["Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"]
 license = "Apache-2.0 OR MIT"
 readme = "README.md"
 repository = "https://github.com/sebastienrousseau/bankstatementparser-writer-xlsx"
