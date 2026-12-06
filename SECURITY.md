@@ -13,7 +13,7 @@ versions do not.
 
 | Version | Status | Receives security fixes? |
 | :--- | :--- | :--- |
-| `0.0.37` (latest) | Current | ✅ Yes |
+| `0.0.38` (latest) | Current | ✅ Yes |
 | `0.0.36` | Prior | ✅ Yes |
 
 ## Reporting a vulnerability
