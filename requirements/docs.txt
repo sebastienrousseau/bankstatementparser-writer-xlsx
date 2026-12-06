@@ -802,9 +802,9 @@ pandas==2.3.3 ; (python_full_version < "4.0" and python_full_version >= "3.10") 
 pathspec==1.1.1 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.9" and python_version >= "3.11" \
     --hash=sha256:17db5ecd524104a120e173814c90367a96a98d07c45b2e10c2f3919fff91bf5a \
     --hash=sha256:a00ce642f577bf7f473932318056212bc4f8bfdf53128c78bbd5af0b9b20b189
-platformdirs==4.10.0 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.10" and python_version >= "3.11" \
-    --hash=sha256:31e761a6a0ca04faf7353ea759bdba55652be214725111e5aac52dfa29d4bef7 \
-    --hash=sha256:fb516cdb12eb0d857d0cd85a7c57cea4d060bee4578d6cf5a14dfdf8cbf8784a
+platformdirs==4.14.9 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.11" and python_version >= "3.11" \
+    --hash=sha256:c6b188e03ffd4dfe1bf8c4bcb47cd94711af244a9852dbff60297bd753684d5d \
+    --hash=sha256:d0d3a23e7ff282cfa94b77f5a22b81030dcb68ba0430f90c74f4bd8d090782ea
 pydantic==2.14.4 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.10" \
     --hash=sha256:653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc \
     --hash=sha256:7c19f1d46f8accf55a4617a6116e1ade64840870f397b846a2c53fb9019414ba
